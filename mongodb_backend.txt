@@ -1,0 +1,4 @@
+user-name = muhammadpalash1511_db_user
+password = qN026F4DAka3jMSe
+
+connection link = mongodb+srv://muhammadpalash1511_db_user:qN026F4DAka3jMSe@cluster0.vrwpv9s.mongodb.net/?appName=to-do-app
